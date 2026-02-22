@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <header>
+        <nav>
+            <div class="logo" style="font-size: x-large ;">Amazon</div>
+            <input type="text" placeholder="search">
+            
+            <div class="logo">🛒</div>
+        </nav>
+    </header>
+    <nav>
+        <div class="nav-links">
+            <a href="Footwear.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(247, 243, 243);">Footwear</a>
+            <a href="sports.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(255, 255, 255);">Sports</a>
+            <a href="Gadgets.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(255, 255, 255);" >Gadgets</a>
+            <a href="cart.html" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(255, 255, 255);" >🛒</a>
+        </div>
+    </nav>
+    <title>Footwear</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #000;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+        }
+
+        nav ul li {
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        nav ul li:hover {
+            color: orange;
+        }
+
+        /* Product Section */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 220px;
+            margin: 15px;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px gray;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 8px 15px black;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            border-radius: 8px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: orange;
+            color: black;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>Footwear</h2>
+    
+</nav>
+
+<div class="container">
+
+    <!-- Shoes -->
+    <div class="card">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRpSAlo8m1ORXBv3jZalqxKNPCcJHyV8YQTsYFtTIvaMTkyB6jCtf8bFFXznsxLOo3fiY0k0i-pxi29EPXLFzYUnSWSe2sH_CSBa53SQCpgCJikIIdUnwFj4w" height="300" width="300">
+        <h3>Chelsea</h3>
+        <p class="price">₹2,999</p>
+        <button onclick="addToCart('Chelsea',2999,'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRpSAlo8m1ORXBv3jZalqxKNPCcJHyV8YQTsYFtTIvaMTkyB6jCtf8bFFXznsxLOo3fiY0k0i-pxi29EPXLFzYUnSWSe2sH_CSBa53SQCpgCJikIIdUnwFj4w')">Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSRomVjME3q--WrL9ikYI1OtIYCORP4tWTgw_X3_-I49YGX0uP5wIGIOBzwMQAB2r0TVO7JvBgpwMDZXHaX_oiBuC-N-Wr68Sg6CZ_CCK9ACr7UxbENO12r8g" height="300" width="300">
+        <h3>Formal Shoes</h3>
+        <p class="price">₹3,499</p>
+        <button onclick="addToCart('formal shoes',3499,'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSRomVjME3q--WrL9ikYI1OtIYCORP4tWTgw_X3_-I49YGX0uP5wIGIOBzwMQAB2r0TVO7JvBgpwMDZXHaX_oiBuC-N-Wr68Sg6CZ_CCK9ACr7UxbENO12r8g')">Add to cart</button>
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRpJXjMDZCbjsJcAzoYURYyPYIlprYSZZd8wXepz7Avfgb99vtOpI052WWFv29hh5BWfztNSZPSnTieRH1AKftGVg37evQQtezjlG92jiWP5aH2y5f97DXlMQ" height="300" width="300">
+        <h3>running shoes</h3>
+        <p class="price">₹4,199</p>
+        <button onclick="addToCart('running shoes',4199,'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRpJXjMDZCbjsJcAzoYURYyPYIlprYSZZd8wXepz7Avfgb99vtOpI052WWFv29hh5BWfztNSZPSnTieRH1AKftGVg37evQQtezjlG92jiWP5aH2y5f97DXlMQ')">Add to cart</button>
+    </div>
+
+    <!-- Sneakers -->
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ_cwv7xNF8HXVPG0___92FSYu7L-ncih92Qta7TnGz9k-G3T3Mf-DUS18nZuImpaHcQbUWPLd2GCk9U7ODfp0HXqADV4Ua6ZHbKzVnYldKqxPvGrev-i3k" height="300" width="300">
+        <h3>White Sneakers</h3>
+        <p class="price">₹2,499</p>
+        <button onclick="addToCart('White Sneakers ',2499,'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ_cwv7xNF8HXVPG0___92FSYu7L-ncih92Qta7TnGz9k-G3T3Mf-DUS18nZuImpaHcQbUWPLd2GCk9U7ODfp0HXqADV4Ua6ZHbKzVnYldKqxPvGrev-i3k')">Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSP1kbAYlDRbwExCV4cxwxMqe9hdsymKQSRWdh7E-846LS0TrUvvwuKstaXGMT-yV_OuNZxGGk-i17pFugTqT5RJnpW8_dA8oB8mtpbWvI0fO5EyYEnx-U_Ag" height="300" width="300">
+        <h3>Black Sneakers</h3>
+        <p class="price">₹2,799</p>
+        <button onclick="addToCart('Black Sneakers',2799,'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSP1kbAYlDRbwExCV4cxwxMqe9hdsymKQSRWdh7E-846LS0TrUvvwuKstaXGMT-yV_OuNZxGGk-i17pFugTqT5RJnpW8_dA8oB8mtpbWvI0fO5EyYEnx-U_Ag')">Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS1486fBn6l0lbEc2-B8Y6ReSrUuEBHWTmLzuVaH07VnoxoIhGkFRhgjWXBse3bUd9Nbnj2WE9o_dQ9Ku-pVOwiNuDy9L3e-naauedcnndJpetJhwsjnT8C" height="300" width="300">
+        <h3>Sports Sneakers</h3>
+        <p class="price">₹3,199</p>
+        <button onclick="addToCart('Sports Sneakers',3199,'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS1486fBn6l0lbEc2-B8Y6ReSrUuEBHWTmLzuVaH07VnoxoIhGkFRhgjWXBse3bUd9Nbnj2WE9o_dQ9Ku-pVOwiNuDy9L3e-naauedcnndJpetJhwsjnT8')">Add to cart</button>
+    </div>
+
+    <!-- Slippers -->
+    <div class="card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTFZQ0PDwhJ1420VY9vYM91fix7Sn_1twBjWJF5RYIp8NRN1gcUnc_QrxPQDBGDGlrcLbM37-Jp1wEihc-i7J2V8oHKGqBRn451QdlrXx7vzCzxry4Q2GY6iA" height="300" width="300">
+        <h3>Flip Flops</h3>
+        <p class="price">₹799</p>
+        <button onclick="addToCart('flip flops',799,'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTFZQ0PDwhJ1420VY9vYM91fix7Sn_1twBjWJF5RYIp8NRN1gcUnc_QrxPQDBGDGlrcLbM37-Jp1wEihc-i7J2V8oHKGqBRn451QdlrXx7vzCzxry4Q2GY6iA')">Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="data:image/webp;base64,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" height="300" width="300">
+        <h3>Comfort Slippers</h3>
+        <p class="price">₹999</p>
+        <button>Add to cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRUVnqglnKCDN52m_jjlzhzCjvY48y9YJzm0L4O0UiOA2IKBI3RM_PZ-yOMCiQgYX62ArncYfocgwkwb5rOA9cp8thRBVsex9jjOAzDeYPbAntl9rlT7deULQ" height="300" width="300">
+        <h3>Casual Slippers</h3>
+        <p class="price">₹899</p>
+        <button>Add to cart</button>
+    </div>
+
+    <!-- Extra Item -->
+    <div class="card">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSENpXxmWCr7iG3QkDh4Zk-o6ppcB_V29D60jHVDushpDZaPq2wUy93idcmuRh7ddtPUqrwRNpZW-WC1AsGUisS3ufT4eE9YM4Gs2ucz7i4-O-jGK3dIpVSRg  " height="300" width="300">
+        <h3>High Top Sneakers</h3>
+        <p class="price">₹3,599</p>
+        <button>Add to cart</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

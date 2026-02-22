@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding-top: 30px;
+        }
+        .payment-box {
+            background: white;
+            padding: 25px;
+            width: 400px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        input, select {
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #28a745;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        .payment-method {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="payment-box">
+        <h2>Select Payment Method 💳</h2>
+
+        <select onchange="showPaymentOption(this.value)">
+            <option value="">-- Choose Payment Method --</option>
+            <option value="card">Credit/Debit Card</option>
+            <option value="upi">UPI</option>
+            <option value="netbanking">Net Banking</option>
+            <option value="cod">Cash on Delivery</option>
+        </select>
+
+        <!-- Card Payment -->
+        <div id="card" class="payment-method">
+            <input type="text" placeholder="Card Holder Name">
+            <input type="text" placeholder="Card Number">
+            <input type="month">
+            <input type="password" placeholder="CVV">
+        </div>
+
+        <!-- UPI Payment -->
+        <div id="upi" class="payment-method">
+            <input type="text" placeholder="Enter UPI ID (example@upi)">
+        </div>
+
+        <!-- Net Banking -->
+        <div id="netbanking" class="payment-method">
+            <select>
+                <option>Select Bank</option>
+                <option>SBI</option>
+                <option>HDFC</option>
+                <option>ICICI</option>
+                <option>Axis Bank</option>
+            </select>
+        </div>
+
+        <!-- COD -->
+        <div id="cod" class="payment-method">
+            <p>Pay cash at the time of delivery.</p>
+        </div>
+
+        <br>
+        <button onclick="payNow()">Pay Now</button>
+    </div>
+
+    <script>
+        function showPaymentOption(method) {
+            var methods = document.getElementsByClassName("payment-method");
+            for (var i = 0; i < methods.length; i++) {
+                methods[i].style.display = "none";
+            }
+            if (method !== "") {
+                document.getElementById(method).style.display = "block";
+            }
+        }
+
+        function payNow() {
+            alert("Payment Successful! ✅");
+            window.location.href = "index.html";
+        }
+    </script>
+    
+
+</body>
+</html>
